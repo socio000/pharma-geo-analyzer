@@ -1,10 +1,28 @@
-# 💊 Pharma GEO Analyzer (offline version)
+# 💊 Pharma GEO Analyzer
 
-A beginner-friendly app that checks how well a pharmaceutical, healthcare, biotech or medical
-document is prepared for **AI assistants**, and rewrites it to be easier for them to cite.
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Streamlit](https://img.shields.io/badge/Streamlit-app-red) ![Offline](https://img.shields.io/badge/runs-100%25%20offline-green) ![Cost](https://img.shields.io/badge/cost-free-brightgreen)
+
+**Is your medical content ready for AI search?** More and more people ask ChatGPT, Perplexity or Google AI
+Overviews about medicines instead of searching the web. This app scores pharmaceutical, healthcare and
+biotech content for **GEO (Generative Engine Optimization)**: how likely AI assistants are to understand,
+trust and cite it. It then rewrites the content to be clearer, more balanced and easier to cite.
 
 **It runs completely on your own laptop.** There's no API key, no account, no internet connection
 needed after installation, and no cost. Your documents never leave your computer.
+
+![Pharma GEO Analyzer: upload a document and get four scores](docs/screenshot-home.png)
+
+## Highlights
+
+- **Four scores (0-100):** GEO Score, AI Citation Readiness, AI Readability and Medical Credibility
+- **Six rule-based "agents"** that analyze content, score it, find missing FAQs and topics, review
+  medical authority, rewrite the text, and write a report
+- **Compliance checks** that flag promotional or absolute claims such as "cures" or "100% safe"
+- **Downloads:** a full PDF report and the rewritten content as a Word (DOCX) file
+- **Transparent and predictable:** every rule is plain Python you can read and tune
+- **Tech stack:** Python, Streamlit, pypdf, python-docx, ReportLab
+
+![Scores, strengths, weaknesses and compliance risks](docs/screenshot-scores.png)
 
 ## What the app does
 
@@ -67,6 +85,7 @@ pharma-geo-analyzer/
 ├── rewriter.py          # Agent 5 (Content Rewriter)
 ├── report_generator.py  # Agent 6 (Report Generator) plus PDF and DOCX export
 ├── utils.py             # file reading, text analysis helpers, shared keyword lists
+├── docs/                # screenshots used in this README
 ├── samples/
 │   └── sample_pharma_article.txt   # a small fictional test document
 ├── .streamlit/
