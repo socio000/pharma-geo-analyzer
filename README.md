@@ -99,6 +99,8 @@ pharma-geo-analyzer/
 
 You only need **Python 3.10 or newer**. If you don't have it, see Step 1 below.
 
+First download the code: on GitHub click the green **Code** button > **Download ZIP** (or use `git clone`).
+
 **Windows:** unzip the folder (right-click the zip > *Extract All*), then **double-click
 `run_windows.bat`** inside the extracted folder. If Python is missing, the script offers to install it
 for you.
