@@ -1,0 +1,10 @@
+# Streamlit settings for this app.
+[server]
+# Don't ask for an email address the first time the app starts.
+showEmailPrompt = false
+# Allow uploads up to 10 MB (the app's own limit).
+maxUploadSize = 10
+
+[browser]
+# Don't send usage statistics to Streamlit.
+gatherUsageStats = false
